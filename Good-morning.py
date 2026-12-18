@@ -7,3 +7,5 @@ elif current_time < 17:
     print("Good Afternoon")
 else:
     print("Good Night")
+
+
